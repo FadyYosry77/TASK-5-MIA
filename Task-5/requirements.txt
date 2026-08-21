@@ -1,0 +1,2 @@
+-r task-5.1/requirements.txt
+-r task-5.2/requirements.txt
